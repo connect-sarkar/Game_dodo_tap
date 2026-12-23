@@ -1,0 +1,2 @@
+{"name":"Dodo Tap","short_name":"Dodo Tap","description":"Can’t fly. Tapping anyway.","start_url":"/","display":"standalone","background_color":"#0c8a78","theme_color":"#0c8a78","categories":["games"],
+"icons":[{"src":"/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},{"src":"/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"},{"src":"/icon-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}]}
