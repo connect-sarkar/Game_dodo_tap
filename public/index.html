@@ -548,5 +548,11 @@ setMute();if(location.hash.startsWith('#d-'))readLink();else home();requestAnima
 if(location.hostname==='localhost')window.dodoTap={step,draw,start,tap,get s(){return{mode,kind,lives,maxLives,bests,left,crashes,shield,seed,b,gates,score,passed,lava,cam,H,nuts}},set pass(n){passed=n;zoneMix=n/15}};
 }
 </script>
+<script>
+// Visitor counts (Vercel Web Analytics). The part after # holds a player's duel score, so it is removed before anything is sent.
+window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};
+window.va('beforeSend',e=>({...e,url:e.url.split('#')[0]}));
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>
